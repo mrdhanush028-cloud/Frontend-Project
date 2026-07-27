@@ -1,0 +1,122 @@
+body{
+    font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  
+  font-style: normal;
+}
+
+.map-container {
+  height: 500px;
+  position: relative; /* ✅ IMPORTANT for tooltip positioning */
+}
+
+.map-container svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* 🌍 Tooltip style */
+.map-tooltip {
+  position: fixed;
+  background: white;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  pointer-events: none;
+}
+
+/* 🔻 Arrow (speech bubble style) */
+.map-tooltip::after {
+  content: "";
+  position: absolute;
+  bottom: -6px;
+  left: 10px;
+  border-width: 6px;
+  border-style: solid;
+  border-color: white transparent transparent transparent;
+}
+
+.backimg {
+  background-image: url("https://cdn.shopify.com/s/files/1/0624/7065/2146/files/Icons_BG.png?v=1681449859");
+}
+
+.txts {
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  text-align: center;
+  position: relative;
+  top: 100px;
+  right: 50px;
+}
+h1{
+    color:white;
+    font-weight: bold;
+    font-size: 50px;
+    text-align: center;
+}
+.hsix{
+    color:deeppink;
+    font-weight:bold;
+    text-align: center;
+    margin:150px;
+    margin-bottom: 50px;
+}
+im1,pho{
+    margin:100px;
+}
+.pho{
+    margin-left: 200px;
+    margin-top:-30px;
+}
+.bg1{
+    background-image: url("https://baskinrobbinsindia.com/cdn/shop/files/India_BG_1920x.png?v=1681449900");
+    height:1000px;
+}
+.bg2{
+    display: flex;              /* 🔥 makes items in one line */
+    align-items: center;        /* vertical alignment */
+    justify-content: center;    /* center horizontally */
+    gap: 15px;                     /* no space between items */
+    font-size: 50px;
+    font-weight: bold;
+    color: #301212;
+}
+.bg3{
+    margin-top: 100px;
+}
+.bg4  {
+   margin-top: 75px;
+}
+.pho1{
+    margin-left:300px;
+    margin-top:50px;
+}
+.prr{
+    text-align: center;
+    color:#3c3a37;
+    font-size:18px;
+    margin:100px;
+}
+.whi{
+    color:white;
+    margin:7px;
+}
+.sp{
+    text-align: center;
+    justify-content: center;
+    gap:20px;
+    font-size:30px;
+    font-weight:bold;
+    position:relative;
+    top:50px;
+}
+.cont{
+    color:white;
+    font-weight: bold;
+    font-size:20px;
+    text-align: center;
+    margin-bottom: 100px;
+    margin-top: 100px;
+}

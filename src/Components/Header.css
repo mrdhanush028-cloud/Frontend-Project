@@ -1,0 +1,573 @@
+*{
+    padding:0px;
+    margin:0px;
+}
+body{
+    font-family: "Poppins", sans-serif;
+	
+}
+.custom-navbar{
+    display:flex;
+    padding:10px;
+    margin-top: 50px;
+    flex-wrap:wrap;
+
+}
+.dropdow{
+    position:relative;
+    flex-wrap:wrap;
+
+}
+.overlay{
+    position:fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0,0,0,0.45);
+    z-index: 99;
+    flex-wrap:wrap;
+
+}
+
+.side-menu{
+    position:fixed;
+    top: 0;
+    left: -320px;              /* hidden initially */
+    width: 320px;
+    height: 100vh;
+    background: white;
+    padding: 30px 20px;
+    transition: left 0.3s ease;
+    z-index: 100;
+}
+
+.side-menu.open {
+    left: 0;
+}
+
+.side-menu ul {
+    list-style: none;
+    padding: 0;
+}
+
+.side-menu li {
+    font-size: 20px;
+    padding: 15px 0;
+    cursor: pointer;
+}
+
+.side-menu li:hover {
+    color: deeppink;
+}
+
+.close-btn{
+    font-size: 24px;
+    cursor: pointer;
+    display: block;
+    margin-bottom: 30px;
+
+}
+
+
+
+.menu-icon{
+    cursor:pointer;
+    margin-left:100px;
+    position: relative;
+    z-index: 10;
+    flex-wrap:wrap;
+
+}
+.navhead{
+   margin-left:300px;
+}
+.pink-btn{
+    color: white;
+    border-radius: 10px;
+    background-color:deeppink;
+    margin-left:100px;
+    flex-wrap:wrap;
+
+}
+.pink-btn:hover {
+    background-color: rgb(205, 3, 121);
+    color:white;
+}
+.navbtn{
+    margin-left:160px;
+    flex-wrap:wrap;
+
+}
+.containe{
+    position:relative;
+    top:20px;
+    flex-wrap:wrap;
+
+}
+.ima{
+    display:flex;
+}
+.photo{
+    justify-content: flex-start;
+    position:relative;
+    left:150px;
+    top:40px;
+}
+.txt{
+    justify-content: flex-start;
+    position:relative;
+    left:170px;
+    top:55px;
+    bottom:20px;
+}
+.hrr{
+     position:relative;
+     top:40px;
+}
+.hrrr{
+    position:relative;
+     top:200px;
+}
+.para{
+    position:relative;
+    top: 150px;
+    left:170px;
+    color:grey;
+}
+.paraa{
+    position:relative;
+    top: 155px;
+    left:170px;
+    }
+
+.galaxy{
+    display:flex;
+
+}
+.par{
+    
+    position:relative;
+    top: 165px;
+    left:170px;
+    color:white;
+    background-color:rgb(250, 67, 128);
+
+}
+.par:hover{
+    background-color:rgb(250, 67, 128);
+    color:white;
+}
+.parr{
+    
+    position:relative;
+    top: 165px;
+    left:220px;
+    color:grey;
+    background-color:white;
+    border:1px solid rgb(250, 67, 128);
+}
+.parr:hover{
+    border:1px solid rgb(250, 67, 128);
+    color:grey;
+}
+.gal{
+    position:relative;
+    top: 175px;
+    left:200px;
+    color:grey;
+}
+.idhayam{
+    color:rgb(250, 67, 128);
+}
+
+.photoo{
+    position:relative;
+    top: 150px;
+    left: 60px;
+    border-radius:10px;
+
+}
+.grey{
+    color:grey;
+    position:relative;
+    top: 210px;
+    left:170px;
+}
+.gre{
+    font-size: smaller;
+    position:relative;
+    top:15px;
+    left:10px;
+}
+.gree{
+   position:relative;
+    
+    left:50px;
+}
+.grre{
+    position:relative;
+    top:-5px;
+    left:10px;
+    font-size: smaller;
+}
+.greee{
+    position:relative;
+    top:20px;
+    left:10px;
+}
+.title{
+    text-align: center;
+    justify-content: center;
+    gap:20px;
+    font-size:30px;
+    font-weight:bold;
+
+}
+.pink{
+    color:deeppink;
+    justify-content: center;
+    padding-top: 10px;
+    font-weight: bold;
+    padding-right: 5px;
+}
+.brown{
+    color:rgb(63, 2, 2);
+    justify-content: center;
+    font-weight: bold;
+    margin-top:-7px;
+    margin-bottom: 50px;
+    padding-left:5px;
+    
+}
+
+
+
+.car{
+     border: none;
+    background: transparent;
+    display:flex;
+    justify-content: center;
+}
+.carimg{
+     transition: transform 0.3s ease;
+     justify-content: center;
+     align-items: center;
+     cursor:pointer;
+}
+.product-card:hover .carimg{
+    transform: translateY(-25px);
+    
+
+    
+}
+.boldwrd{
+    color:rgb(63, 2, 2);
+    text-align: center;
+    font-size: 30px;
+    font-weight:bold;
+
+}
+.wrd{
+    color:rgb(63, 2, 2);
+    text-align: center;
+}
+.product-card{
+flex:0 0 33.33%;
+max-width:33.33%;
+text-align:center;
+padding:20px;
+}
+.slider-container{
+position:relative;
+display:flex;
+align-items:center;
+overflow: hidden;
+}
+
+.product-slider{
+display:flex;
+overflow:hidden;
+scroll-behavior:smooth;
+align-items: center;
+}
+
+.product-slider::-webkit-scrollbar{
+display:none;
+}
+.arrow{
+background:none;
+border:none;
+font-size:35px;
+cursor:pointer;
+position:absolute;
+top:50%;
+transform:translateY(-50%);
+z-index:100;
+color:deeppink;
+}
+
+.left{
+left:10px;
+}
+
+.right{
+right:10px;
+}
+
+.order{
+    color:rgb(227, 218, 218);
+    background-color:deeppink;
+    border-radius: 2px;
+    font-weight: bold;
+}
+.order:hover{
+    color:white;
+    background-color:deeppink;
+}
+.trendprod{
+    margin-top:100px;
+    margin-bottom:100px;
+}
+
+.trendprodd{
+    background-image: url("https://tse2.mm.bing.net/th/id/OIP.7I_vU_OUjG8iBPdPu9lGUAHaDf?pid=Api&P=0&h=180" );
+    background-repeat: no-repeat;
+    background-size: cover;     /* makes image cover full area */
+    background-position: center; /* keeps image centered */
+    width: 100%;
+    height: 600px;
+    padding:20px;
+    margin-top:150px;
+    margin-bottom: 100px;
+}
+
+.range{
+    display:flex;
+    overflow-x:auto;
+    scroll-behavior:smooth;
+    margin-top: 40px;
+}
+.icream{
+    margin-top: 20px;
+    margin-left:-5px;
+    
+}
+.colring{
+    color:deeppink;
+    font-weight:bold;
+    margin-top:10px;
+    
+}
+
+
+a{
+    text-decoration: none;
+    color:white;
+}
+
+.carousel-wrapper{
+    width:1100px;
+    margin:auto;
+    overflow:hidden;
+}
+.card{
+    min-width: 550px;
+    margin-right:10px;
+    background: white;
+    padding:20px;
+    border-radius: 10px;
+    border: none;
+}
+.dots{
+    text-align:center;
+    margin-top: 10px;
+}
+
+.dot{
+    height:10px;
+    width:10px;
+    background:#ccc;
+    border-radius:50%;
+    display:inline-block;
+    margin:5px;
+    cursor:pointer;
+}
+
+.dot.active{
+background:deeppink;
+}
+
+.final{
+    background-image: url("https://baskinrobbinsindia.com/cdn/shop/t/27/assets/Footer_BG_New.png?v=35596627932696561531752826767");
+    background-size:cover;
+    background-repeat:no-repeat;
+    background-position:center;
+    color:white;
+    height:900px;
+    width:100%;
+    font-size: 17px;
+}
+
+.spacing{
+    position:relative;
+    left:400px;
+    margin-top:550px;
+   
+}
+
+.spacing1{
+    position:relative;
+    right:-100px;
+     margin-top:550px;
+    
+}
+
+.spacing2{
+    position:relative;
+    right:180px;
+     margin-top:550px;
+}
+.ist{
+    list-style: none;
+     padding: 5px;
+     color:white;
+}
+.click{
+    background-color: deeppink;
+    margin-left:-5px;
+    color:white;
+    font-weight: bold;
+}
+.fill{
+width:200px;
+}
+.fill1{
+    display:flex;
+}
+
+.las{
+    margin-top:50px;
+    padding-left: 100px;
+    padding-top: 100px;
+    padding-right: 100px;
+   
+}
+
+.las1{
+    margin-top:50px;
+    padding-left: 180px;
+    padding-top: 80px;
+    padding-right: 100px;
+   
+}
+
+.las2{
+    margin-top:50px;
+    padding-left: 350px;
+    padding-top: 100px;
+    padding-right: 100px;
+
+}
+
+.ico{
+    font-size:30px;
+    padding-left: 10px;
+    padding-right: 10px;
+    cursor:pointer;
+    color:white;
+    
+}
+
+.narrow{
+    
+    width:500px;
+    height:800px;
+    background-color: rgb(71, 35, 8);
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    padding-top:50px;
+    
+}
+
+.narimg{
+    margin-top: 60px;
+    height:40px;
+    width:70px;
+}
+.nartxt{
+   margin-top: 60px;
+    color:white;
+    font-weight: bold;
+}
+
+.nartxt1{
+    
+    color:white;
+    font-weight: bold;
+    font-size: x-small;
+}
+
+.mail{
+    margin-top: 20px;
+    width:80%;
+    padding:10px;
+    border:none;
+    border-radius:8px;
+
+}
+
+.phone-box{
+    display:flex;
+    border:1px solid white;
+    border-radius: 8px;
+    width:80%;
+    margin-top: 20px;
+}
+
+.phone-box select{
+    border:none;
+    padding:10px;
+    background:transparent;
+    color:white;
+    border-right:1px solid white;
+}
+.phone-box input{
+    border:none;
+    flex:1;
+    padding:10px;
+    background:transparent;
+    color:white;
+    outline:none;
+
+}
+.phone-box span{
+    display:flex;
+    align-items:center;
+    padding:0 10px;
+    
+}
+.cal{
+    color:white;
+    padding:10px;
+}
+.con{
+    width:300px;
+    margin-top: 50px;
+    display: flex;
+    align-items: flex-start;  
+    gap: 8px;
+}
+.con input[type="checkbox"]{
+    transform: scale(1.5);   
+    margin-right: 8px;      
+    cursor: pointer;
+}
+.fin{
+    align-items: flex-end;
+    color:white;
+    margin-top: 150px;
+    font-size: small;
+}
